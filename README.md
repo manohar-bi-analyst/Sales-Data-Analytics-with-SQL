@@ -106,4 +106,4 @@ Full detail is in [`insights/key_findings.md`](insights/key_findings.md).
 MySQL 8.0, MySQL Workbench, Git and GitHub.
 
 ## Author
-Your Name | [LinkedIn](https://www.linkedin.com/) | your.email@example.com
+Manohar | https://www.linkedin.com/in/manohar-chelladurai-46b00a1b7 | manoharchelladurai73@gmail.com

@@ -23,11 +23,7 @@ revenue coming from bikes and 68% of customers acquired in a single year (2013).
 
 Orders span 2010-12-29 to 2014-01-28.
 
-```
-dim_customers (customer_key) ──┐
-                               ├── fact_sales
-dim_products  (product_key)  ──┘
-```
+![Star schema](docs/data_model.png)
 
 ## Repository structure
 

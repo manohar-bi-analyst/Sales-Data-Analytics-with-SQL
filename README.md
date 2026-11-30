@@ -28,8 +28,9 @@ Orders span 2010-12-29 to 2014-01-28.
 ## Repository structure
 
 ```
-sql-sales-analytics/
+Sales-Data-Analytics-with-SQL/
 ├── README.md
+├── LICENSE
 ├── datasets/
 │   ├── dim_customers.csv
 │   ├── dim_products.csv
@@ -42,7 +43,7 @@ sql-sales-analytics/
 ├── insights/
 │   └── key_findings.md
 └── docs/
-    └── (schema diagram and result screenshots)
+    └── data_model.png
 ```
 
 ## SQL concepts used
